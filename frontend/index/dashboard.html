@@ -1,0 +1,32 @@
+<div class="metrics-grid">
+    <div class="card">
+        <p style="color: #64748b; font-size: 14px; margin: 0;">Total Pacientes</p>
+        <h2 id="stat-total" style="font-size: 28px; margin: 8px 0 0 0;">0</h2>
+    </div>
+    <div class="card">
+        <p style="color: #64748b; font-size: 14px; margin: 0;">Riesgo Bajo</p>
+        <h2 id="stat-bajo" style="font-size: 28px; margin: 8px 0 0 0; color: #10b981;">0</h2>
+    </div>
+    <div class="card">
+        <p style="color: #64748b; font-size: 14px; margin: 0;">Riesgo Medio</p>
+        <h2 id="stat-medio" style="font-size: 28px; margin: 8px 0 0 0; color: #f59e0b;">0</h2>
+    </div>
+    <div class="card">
+        <p style="color: #64748b; font-size: 14px; margin: 0;">Riesgo Alto</p>
+        <h2 id="stat-alto" style="font-size: 28px; margin: 8px 0 0 0; color: #ef4444;">0</h2>
+    </div>
+</div>
+
+<div class="dashboard-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <div class="card">
+        <h3>Distribución de Riesgo</h3>
+        <canvas id="graficoRiesgos" style="max-height: 300px;"></canvas>
+    </div>
+    <div class="card">
+    <h3>Pacientes Recientes</h3>
+    <table style="width: 100%; border-collapse: collapse;">
+        <tbody id="lista-recientes">
+            </tbody>
+    </table>
+</div>
+</div>
